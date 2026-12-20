@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "id": "f0694a0d-bceb-4584-a942-fab1bfff2f08",
+      "shortId": 27884,
+      "eventId": "97a7abe7-c240-11f1-a3ae-0050560110a3",
+      "eventShortId": 13138,
+      "title": "„Lumina“ parkas: Kino magija | DOVANŲ KUPONAS",
+      "titleSlug": "lumina-parkas-kino-magija-dovanu-kuponas",
+      "showDate": false,
+      "startDateTime": "2026-10-23T18:30:00.0000000",
+      "venueName": "Vilniaus universiteto botanikos sodas",
+      "city": "Vilnius",
+      "showGroupName": "",
+      "promoterName": "Expo Vox, UAB",
+      "isEventGroup": false,
+      "isGiftVoucher": false
+    },
+    {
+      "id": "387d5c5e-42e7-424d-a683-1041ea802e8b",
+      "shortId": 29098,
+      "eventId": "10b8e289-ea42-11f1-a3bd-0050560110a4",
+      "eventShortId": 13463,
+      "title": "Stebuklų parkas: švytinčių dinozaurų festivalis",
+      "titleSlug": "stebuklu-parkas-svytinciu-dinozauru-festivalis",
+      "showDate": true,
+      "startDateTime": "2026-12-12T15:00:00.0000000",
+      "venueName": "Dinozaurų parkas Dino.lt Radailiai",
+      "city": "Klaipėda",
+      "showGroupName": "",
+      "promoterName": "Ona Pavyzdienė, Asmuo",
+      "isEventGroup": false,
+      "isGiftVoucher": false
+    },
+    {
+      "id": "fde8788c-9d98-11ee-a36b-0050560110a4",
+      "shortId": 28,
+      "eventShortId": 0,
+      "title": "Stalo teatro DOVANŲ KUPONAS",
+      "titleSlug": "stalo-teatro-dovanu-kuponas",
+      "showDate": false,
+      "promoterName": "Stalo teatras, VŠĮ",
+      "isEventGroup": false,
+      "isGiftVoucher": true
+    }
+  ],
+  "resultStatus": "OK"
+}
