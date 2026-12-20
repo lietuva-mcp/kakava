@@ -1,0 +1,213 @@
+{
+  "eventBlocks": [],
+  "shows": [
+    {
+      "id": "b6c6a6e8-f439-4976-bcd5-d7c7f5fe26b9",
+      "shortId": 29520,
+      "eventId": "ca4f9f6d-cec0-11f0-a397-0050560110a4",
+      "eventShortId": 11395,
+      "eventTitle": "Žiemos pasaka cirke",
+      "eventTitleForAnalytics": "Žiemos pasaka cirke",
+      "eventTitleSlug": "ziemos-pasaka-cirke",
+      "eventTitleSlugs": [
+        {
+          "language": "en",
+          "value": "winter-s-tale-at-tne-circus"
+        },
+        {
+          "language": "lt",
+          "value": "ziemos-pasaka-cirke"
+        }
+      ],
+      "hasEnglishDescription": true,
+      "eventDescription": "Spalvinga ir jauki šventinė cirko pasaka skirta visai šeimai.    <br>",
+      "eventPicture": {
+        "desktopPictureUrl": "https://res.cloudinary.com/kakavalt/image/fetch/w_1200,f_auto,q_auto:good/https://api.kakava.lt//api/v1/event/picture/bae522a5-f39c-11f1-a3bd-0050560110a4",
+        "mobilePictureUrl": "https://res.cloudinary.com/kakavalt/image/fetch/w_1200,f_auto,q_auto:good/https://api.kakava.lt//api/v1/event/picture/ca4f9f70-cec0-11f0-a397-0050560110a4",
+        "coverPictureUrl": "https://res.cloudinary.com/kakavalt/image/fetch/w_1200,f_auto,q_auto:good/https://api.kakava.lt//api/v1/event/picture/bae522a5-f39c-11f1-a3bd-0050560110a4"
+      },
+      "eventCategories": [
+        {
+          "id": 3
+        },
+        {
+          "id": 38
+        },
+        {
+          "id": 47
+        }
+      ],
+      "state": "Selling",
+      "startDateTime": "2026-12-30T18:30:00.0000000",
+      "endDateTime": "2026-12-30T19:40:00.0000000",
+      "showDate": true,
+      "distributionStartDateTime": "2026-12-08T10:03:00.0000000",
+      "showPeriod": false,
+      "duration": "1 val. 10 min.",
+      "marks": [
+        "PROMOTION"
+      ],
+      "customMarks": [
+        {
+          "name": "Akcija",
+          "color": "FF006F",
+          "pictureUrl": ""
+        },
+        {
+          "name": "Šeimai",
+          "color": "2B98FA",
+          "pictureUrl": ""
+        }
+      ],
+      "frontEndStatus": [
+        "SELLING"
+      ],
+      "break": true,
+      "breakDuration": "15 min.",
+      "doorOpening": "30 min. iki pradžios pasirodymo pradžios",
+      "location": {
+        "id": "c7c4033c-6749-11ed-a34b-0050560110a4",
+        "name": "Kamerinis cirkas - muziejus",
+        "address": "Drobės g. 31"
+      },
+      "city": {
+        "id": 15,
+        "name": "Kaunas",
+        "isImportant": true
+      },
+      "venueAddress": "Drobės g. 31, Kaunas, Lietuva",
+      "priceFrom": 1200,
+      "priceFromWithTaxes": 1200,
+      "kidsForFreeTill": 3,
+      "kidsForFreeTillComment": "imtinai, neužimant papildomos vietos",
+      "promotionName": "Du bilietus perki, trečias - nemokamai!",
+      "relatedGiftVouchers": [
+        1,
+        32
+      ],
+      "otherImportantInformation": "Atvykimas į Kamerinio cirko kiemelį - per Kanapių gatvę.<br>Nemokamas lankymas I grupės neįgaliesiems (būtina pateikti dokumentą).<br>Nuolaida vaikams nuo 4 iki 12 metų (imtinai) - bilietus vaikams galite įsigyti krepšelyje pasirinkus nuolaidą.",
+      "clubTicketsAvailable": false,
+      "metaTitle": "Žiemos pasaka cirke",
+      "promoter": {
+        "id": "858ec930-5f46-11ed-a349-0050560110a4",
+        "name": "Baltijos cirkas, VŠĮ",
+        "address": "Drobės g. 31, Kaunas, Lietuva",
+        "companyCode": "134972359",
+        "email": "info@example.org",
+        "phone": "+37060000000",
+        "webAddress": "www.cirkas.lt",
+        "pictureUrl": "",
+        "brandName": "BALTIJOS CIRKAS"
+      },
+      "isHourlySales": false,
+      "ticketLimit": 10,
+      "ticketLimitEmail": "info@example.org"
+    },
+    {
+      "id": "0407a432-5d8f-4d99-a380-ed98c523bf7c",
+      "shortId": 29521,
+      "eventId": "ca4f9f6d-cec0-11f0-a397-0050560110a4",
+      "eventShortId": 11395,
+      "eventTitle": "Žiemos pasaka cirke",
+      "eventTitleForAnalytics": "Žiemos pasaka cirke",
+      "eventTitleSlug": "ziemos-pasaka-cirke",
+      "eventTitleSlugs": [
+        {
+          "language": "en",
+          "value": "winter-s-tale-at-tne-circus"
+        },
+        {
+          "language": "lt",
+          "value": "ziemos-pasaka-cirke"
+        }
+      ],
+      "hasEnglishDescription": true,
+      "eventDescription": "Spalvinga ir jauki šventinė cirko pasaka skirta visai šeimai.    <br>",
+      "eventPicture": {
+        "desktopPictureUrl": "https://res.cloudinary.com/kakavalt/image/fetch/w_1200,f_auto,q_auto:good/https://api.kakava.lt//api/v1/event/picture/bae522a5-f39c-11f1-a3bd-0050560110a4",
+        "mobilePictureUrl": "https://res.cloudinary.com/kakavalt/image/fetch/w_1200,f_auto,q_auto:good/https://api.kakava.lt//api/v1/event/picture/ca4f9f70-cec0-11f0-a397-0050560110a4",
+        "coverPictureUrl": "https://res.cloudinary.com/kakavalt/image/fetch/w_1200,f_auto,q_auto:good/https://api.kakava.lt//api/v1/event/picture/bae522a5-f39c-11f1-a3bd-0050560110a4"
+      },
+      "eventCategories": [
+        {
+          "id": 3
+        },
+        {
+          "id": 38
+        },
+        {
+          "id": 47
+        }
+      ],
+      "state": "Selling",
+      "startDateTime": "2027-01-09T16:00:00.0000000",
+      "endDateTime": "2027-01-09T17:10:00.0000000",
+      "showDate": true,
+      "distributionStartDateTime": "2026-12-08T10:04:00.0000000",
+      "showPeriod": false,
+      "duration": "1 val. 10 min.",
+      "marks": [
+        "PROMOTION"
+      ],
+      "customMarks": [
+        {
+          "name": "Akcija",
+          "color": "FF006F",
+          "pictureUrl": ""
+        },
+        {
+          "name": "Šeimai",
+          "color": "2B98FA",
+          "pictureUrl": ""
+        }
+      ],
+      "frontEndStatus": [
+        "SELLING"
+      ],
+      "break": true,
+      "breakDuration": "15 min.",
+      "doorOpening": "30 min. iki pradžios pasirodymo pradžios",
+      "location": {
+        "id": "c7c4033c-6749-11ed-a34b-0050560110a4",
+        "name": "Kamerinis cirkas - muziejus",
+        "address": "Drobės g. 31"
+      },
+      "city": {
+        "id": 15,
+        "name": "Kaunas",
+        "isImportant": true
+      },
+      "venueAddress": "Drobės g. 31, Kaunas, Lietuva",
+      "priceFrom": 1200,
+      "priceFromWithTaxes": 1200,
+      "kidsForFreeTill": 3,
+      "kidsForFreeTillComment": "imtinai, neužimant papildomos vietos",
+      "promotionName": "Du bilietus perki, trečias - nemokamai!",
+      "relatedGiftVouchers": [
+        1,
+        32
+      ],
+      "otherImportantInformation": "Atvykimas į Kamerinio cirko kiemelį - per Kanapių gatvę.<br>Nemokamas lankymas I grupės neįgaliesiems (būtina pateikti dokumentą).<br>Nuolaida vaikams nuo 4 iki 12 metų (imtinai) - bilietus vaikams galite įsigyti krepšelyje pasirinkus nuolaidą.",
+      "clubTicketsAvailable": false,
+      "metaTitle": "Žiemos pasaka cirke",
+      "promoter": {
+        "id": "858ec930-5f46-11ed-a349-0050560110a4",
+        "name": "Baltijos cirkas, VŠĮ",
+        "address": "Drobės g. 31, Kaunas, Lietuva",
+        "companyCode": "134972359",
+        "email": "info@example.org",
+        "phone": "+37060000000",
+        "webAddress": "www.cirkas.lt",
+        "pictureUrl": "",
+        "brandName": "BALTIJOS CIRKAS"
+      },
+      "isHourlySales": false,
+      "ticketLimit": 10,
+      "ticketLimitEmail": "info@example.org"
+    }
+  ],
+  "giftVouchers": [],
+  "eventGroups": [],
+  "hasNextPage": false,
+  "resultStatus": "OK"
+}

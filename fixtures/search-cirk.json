@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "id": "b6c6a6e8-f439-4976-bcd5-d7c7f5fe26b9",
+      "shortId": 29520,
+      "eventId": "ca4f9f6d-cec0-11f0-a397-0050560110a4",
+      "eventShortId": 11395,
+      "title": "Žiemos pasaka cirke",
+      "titleSlug": "ziemos-pasaka-cirke",
+      "showDate": true,
+      "startDateTime": "2026-12-30T18:30:00.0000000",
+      "venueName": "Kamerinis cirkas - muziejus",
+      "city": "Kaunas",
+      "showGroupName": "",
+      "promoterName": "Baltijos cirkas, VŠĮ",
+      "isEventGroup": false,
+      "isGiftVoucher": false
+    },
+    {
+      "id": "0407a432-5d8f-4d99-a380-ed98c523bf7c",
+      "shortId": 29521,
+      "eventId": "ca4f9f6d-cec0-11f0-a397-0050560110a4",
+      "eventShortId": 11395,
+      "title": "Žiemos pasaka cirke",
+      "titleSlug": "ziemos-pasaka-cirke",
+      "showDate": true,
+      "startDateTime": "2027-01-09T16:00:00.0000000",
+      "venueName": "Kamerinis cirkas - muziejus",
+      "city": "Kaunas",
+      "showGroupName": "",
+      "promoterName": "Baltijos cirkas, VŠĮ",
+      "isEventGroup": false,
+      "isGiftVoucher": false
+    }
+  ],
+  "resultStatus": "OK"
+}
