@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lietuva-mcp/kakava",
+  "title": "Kakava.lt",
+  "description": "Search Lithuanian events on Kakava.lt: dates, venues, prices and ticket links.",
+  "websiteUrl": "https://lietuva.dev/mcp/kakava",
+  "repository": {
+    "url": "https://github.com/lietuva-mcp/kakava",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@lietuva-mcp/kakava",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
