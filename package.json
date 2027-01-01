@@ -1,6 +1,7 @@
 {
   "name": "@lietuva-mcp/kakava",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "mcpName": "io.github.lietuva-mcp/kakava",
   "description": "Kakava.lt for Claude and any MCP client: search Lithuanian events and read their dates, venues, prices and ticket links, as an anonymous visitor, politely paced. Zero dependencies.",
   "type": "module",
   "imports": {
@@ -36,7 +37,7 @@
     "type": "git",
     "url": "git+https://github.com/lietuva-mcp/kakava.git"
   },
-  "homepage": "https://github.com/lietuva-mcp/kakava",
+  "homepage": "https://lietuva.dev/mcp/kakava",
   "bugs": {
     "url": "https://github.com/lietuva-mcp/kakava/issues"
   },
@@ -49,7 +50,10 @@
     "theatre",
     "mcp",
     "model-context-protocol",
-    "claude"
+    "claude",
+    "mcp-server",
+    "lietuva",
+    "ai-agents"
   ],
   "lietuva": {
     "domain": "kakava.lt",

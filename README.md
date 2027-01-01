@@ -7,6 +7,8 @@ searches Kakava's events the way kakava.lt's own search box does for an anonymou
 
 Zero dependencies: Node's own `fetch`, and nothing else.
 
+**Lietuviškai:** Kakava.lt renginių paieška ir vieno renginio duomenys: datos ir laikai, vieta ir miestas, mažiausia kaina, organizatorius ir nuoroda į bilietus. Kaip įsidiegti: [lietuva.dev/lt/mcp/kakava](https://lietuva.dev/lt/mcp/kakava).
+
 ---
 
 ## What it can do
